@@ -1,15 +1,72 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="refresh" content="0; url=https://play.google.com/store/apps/details?id=com.meuzovo.donaluiza">
-    <title>Dona Luiza</title>
-    <script>
-      window.location.replace('https://play.google.com/store/apps/details?id=com.meuzovo.donaluiza');
-    </script>
-  </head>
-  <body>
-    <p>Redirecionando para o Dona Luiza...</p>
-  </body>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <meta name="description" content="A página que você procura não foi encontrada.">
+  <title>Página não encontrada | MeuZovo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="shortcut icon" href="image/Logo.png" type="image/x-icon">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="404.css">
+</head>
+
+<body class="error-page">
+  <header class="error-header">
+    <div class="container error-header-inner">
+      <a href="index.html" class="error-logo" aria-label="MeuZovo - página inicial">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="image/logo-large.png">
+          <source media="(min-width: 768px)" srcset="image/logo-med.png">
+          <img src="image/logo-small.png" alt="MeuZovo">
+        </picture>
+      </a>
+      <span class="error-header-label">ERRO 404</span>
+    </div>
+  </header>
+
+  <main class="error-main">
+    <div class="error-atmosphere" aria-hidden="true"></div>
+    <div class="container error-layout">
+      <section class="error-content" aria-labelledby="error-title">
+        <span class="error-kicker">PÁGINA NÃO ENCONTRADA</span>
+        <p class="error-code" aria-hidden="true">404</p>
+        <h1 id="error-title">ESSA ROTA<br><span>LEVOU NOREP.</span></h1>
+        <p class="error-description">
+          A página que você procura não foi encontrada. Volte para o início e tente mais uma repetição.
+        </p>
+        <div class="error-actions">
+          <a href="index.html" class="error-button error-button-primary">VOLTAR AO INÍCIO <span aria-hidden="true">›</span></a>
+          <a href="https://play.google.com/store/apps/details?id=com.meuzovo.donaluiza"
+            class="error-button error-button-secondary">BAIXAR O APP</a>
+        </div>
+      </section>
+
+      <div class="error-visual" aria-hidden="true">
+        <span class="error-outline">404</span>
+        <div class="error-glow"></div>
+        <img src="image/mascote.png" alt="">
+      </div>
+    </div>
+  </main>
+
+  <footer class="error-footer">
+    <div class="container error-footer-inner">
+      <a href="index.html" class="error-footer-brand" aria-label="MeuZovo - página inicial">
+        <img src="image/logo1.png" alt="MeuZovo - Humor, treino pesado e atitude">
+      </a>
+      <div class="error-company-info">
+        <p>&copy; 2026 MeuZovo<span class="reg">&reg;</span>. Todos os direitos reservados.</p>
+        <p>CNPJ: 69.445.716/0001-07</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
 </html>
